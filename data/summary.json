@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:49:01.735413+00:00",
+  "updated_at": "2026-12-08T23:56:46.007806+00:00",
   "source": "BoxScore Lab, https://boxscorelab.com/downloads/ (CC BY 4.0; NBA-derived)",
   "seasons": {
     "2025-26": {
@@ -818,7 +818,7 @@
       ]
     },
     "2026-27": {
-      "games": 336,
+      "games": 340,
       "teams": [
         {
           "team": "ATL",
@@ -844,23 +844,23 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 9,
+          "scoring_rank": 8,
           "defense_rank": 14
         },
         {
           "team": "BKN",
-          "gp": 21,
-          "ppg": 110.52,
-          "opp_ppg": 118.14,
-          "fg_pct": 45.5,
-          "three_pm": 14.67,
-          "three_pa": 40.24,
-          "three_pct": 36.4,
-          "opp_three_pm": 14.1,
-          "opp_three_pa": 39.0,
-          "opp_three_pct": 36.1,
-          "opp_fg_pct": 47.8,
-          "defensive_shooting_games": 21,
+          "gp": 22,
+          "ppg": 110.86,
+          "opp_ppg": 116.91,
+          "fg_pct": 45.6,
+          "three_pm": 14.77,
+          "three_pa": 40.14,
+          "three_pct": 36.8,
+          "opp_three_pm": 14.09,
+          "opp_three_pa": 38.86,
+          "opp_three_pct": 36.3,
+          "opp_fg_pct": 47.5,
+          "defensive_shooting_games": 22,
           "position_defense": {
             "PG": null,
             "SG": null,
@@ -872,7 +872,7 @@
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
           "scoring_rank": 22,
-          "defense_rank": 26
+          "defense_rank": 24
         },
         {
           "team": "BOS",
@@ -898,23 +898,23 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 19,
+          "scoring_rank": 20,
           "defense_rank": 1
         },
         {
           "team": "CHA",
-          "gp": 20,
-          "ppg": 102.25,
-          "opp_ppg": 110.35,
-          "fg_pct": 41.1,
-          "three_pm": 14.1,
-          "three_pa": 44.4,
-          "three_pct": 31.8,
-          "opp_three_pm": 14.5,
-          "opp_three_pa": 36.2,
-          "opp_three_pct": 40.1,
-          "opp_fg_pct": 47.8,
-          "defensive_shooting_games": 20,
+          "gp": 21,
+          "ppg": 102.67,
+          "opp_ppg": 110.67,
+          "fg_pct": 41.0,
+          "three_pm": 14.05,
+          "three_pa": 43.81,
+          "three_pct": 32.1,
+          "opp_three_pm": 14.14,
+          "opp_three_pa": 35.57,
+          "opp_three_pct": 39.8,
+          "opp_fg_pct": 48.0,
+          "defensive_shooting_games": 21,
           "position_defense": {
             "PG": null,
             "SG": null,
@@ -930,18 +930,18 @@
         },
         {
           "team": "CHI",
-          "gp": 21,
-          "ppg": 115.71,
-          "opp_ppg": 121.24,
-          "fg_pct": 45.5,
-          "three_pm": 14.29,
-          "three_pa": 41.62,
-          "three_pct": 34.3,
-          "opp_three_pm": 12.71,
-          "opp_three_pa": 35.48,
-          "opp_three_pct": 35.8,
+          "gp": 22,
+          "ppg": 114.59,
+          "opp_ppg": 121.09,
+          "fg_pct": 45.3,
+          "three_pm": 14.27,
+          "three_pa": 41.36,
+          "three_pct": 34.5,
+          "opp_three_pm": 12.91,
+          "opp_three_pa": 35.59,
+          "opp_three_pct": 36.3,
           "opp_fg_pct": 47.7,
-          "defensive_shooting_games": 21,
+          "defensive_shooting_games": 22,
           "position_defense": {
             "PG": null,
             "SG": null,
@@ -952,7 +952,7 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 7,
+          "scoring_rank": 10,
           "defense_rank": 30
         },
         {
@@ -980,7 +980,7 @@
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
           "scoring_rank": 5,
-          "defense_rank": 24
+          "defense_rank": 25
         },
         {
           "team": "DAL",
@@ -1033,7 +1033,7 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 11,
+          "scoring_rank": 12,
           "defense_rank": 19
         },
         {
@@ -1060,23 +1060,23 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 20,
+          "scoring_rank": 21,
           "defense_rank": 2
         },
         {
           "team": "GSW",
-          "gp": 21,
-          "ppg": 110.9,
-          "opp_ppg": 111.81,
-          "fg_pct": 44.5,
-          "three_pm": 15.0,
-          "three_pa": 42.0,
-          "three_pct": 35.7,
-          "opp_three_pm": 13.38,
-          "opp_three_pa": 38.71,
-          "opp_three_pct": 34.6,
-          "opp_fg_pct": 46.2,
-          "defensive_shooting_games": 21,
+          "gp": 22,
+          "ppg": 111.32,
+          "opp_ppg": 112.14,
+          "fg_pct": 44.3,
+          "three_pm": 14.95,
+          "three_pa": 41.68,
+          "three_pct": 35.9,
+          "opp_three_pm": 13.5,
+          "opp_three_pa": 38.73,
+          "opp_three_pct": 34.9,
+          "opp_fg_pct": 46.1,
+          "defensive_shooting_games": 22,
           "position_defense": {
             "PG": null,
             "SG": null,
@@ -1087,7 +1087,7 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 21,
+          "scoring_rank": 19,
           "defense_rank": 16
         },
         {
@@ -1119,18 +1119,18 @@
         },
         {
           "team": "IND",
-          "gp": 22,
-          "ppg": 112.18,
-          "opp_ppg": 114.91,
-          "fg_pct": 47.0,
-          "three_pm": 11.45,
-          "three_pa": 35.18,
-          "three_pct": 32.6,
-          "opp_three_pm": 14.32,
-          "opp_three_pa": 38.91,
-          "opp_three_pct": 36.8,
-          "opp_fg_pct": 46.3,
-          "defensive_shooting_games": 22,
+          "gp": 23,
+          "ppg": 113.3,
+          "opp_ppg": 114.7,
+          "fg_pct": 47.5,
+          "three_pm": 11.83,
+          "three_pa": 35.26,
+          "three_pct": 33.5,
+          "opp_three_pm": 14.17,
+          "opp_three_pa": 38.74,
+          "opp_three_pct": 36.6,
+          "opp_fg_pct": 46.2,
+          "defensive_shooting_games": 23,
           "position_defense": {
             "PG": null,
             "SG": null,
@@ -1141,8 +1141,8 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 17,
-          "defense_rank": 21
+          "scoring_rank": 13,
+          "defense_rank": 20
         },
         {
           "team": "LAC",
@@ -1227,18 +1227,18 @@
         },
         {
           "team": "MIA",
-          "gp": 21,
-          "ppg": 118.9,
-          "opp_ppg": 117.48,
-          "fg_pct": 47.5,
-          "three_pm": 13.95,
-          "three_pa": 39.76,
-          "three_pct": 35.1,
-          "opp_three_pm": 14.62,
-          "opp_three_pa": 39.1,
-          "opp_three_pct": 37.4,
-          "opp_fg_pct": 47.4,
-          "defensive_shooting_games": 21,
+          "gp": 22,
+          "ppg": 118.5,
+          "opp_ppg": 118.41,
+          "fg_pct": 47.3,
+          "three_pm": 13.82,
+          "three_pa": 39.55,
+          "three_pct": 34.9,
+          "opp_three_pm": 14.86,
+          "opp_three_pa": 39.0,
+          "opp_three_pct": 38.1,
+          "opp_fg_pct": 47.9,
+          "defensive_shooting_games": 22,
           "position_defense": {
             "PG": null,
             "SG": null,
@@ -1250,7 +1250,7 @@
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
           "scoring_rank": 1,
-          "defense_rank": 25
+          "defense_rank": 26
         },
         {
           "team": "MIL",
@@ -1303,23 +1303,23 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 8,
+          "scoring_rank": 7,
           "defense_rank": 3
         },
         {
           "team": "NOP",
-          "gp": 23,
-          "ppg": 114.17,
-          "opp_ppg": 120.78,
+          "gp": 24,
+          "ppg": 114.38,
+          "opp_ppg": 120.75,
           "fg_pct": 45.0,
-          "three_pm": 10.13,
-          "three_pa": 30.48,
-          "three_pct": 33.2,
-          "opp_three_pm": 13.7,
-          "opp_three_pa": 39.61,
-          "opp_three_pct": 34.6,
-          "opp_fg_pct": 47.8,
-          "defensive_shooting_games": 23,
+          "three_pm": 10.38,
+          "three_pa": 30.83,
+          "three_pct": 33.6,
+          "opp_three_pm": 13.71,
+          "opp_three_pa": 39.42,
+          "opp_three_pct": 34.8,
+          "opp_fg_pct": 47.5,
+          "defensive_shooting_games": 24,
           "position_defense": {
             "PG": null,
             "SG": null,
@@ -1330,7 +1330,7 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 12,
+          "scoring_rank": 11,
           "defense_rank": 29
         },
         {
@@ -1384,7 +1384,7 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 14,
+          "scoring_rank": 15,
           "defense_rank": 11
         },
         {
@@ -1438,7 +1438,7 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 13,
+          "scoring_rank": 14,
           "defense_rank": 12
         },
         {
@@ -1465,7 +1465,7 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 16,
+          "scoring_rank": 17,
           "defense_rank": 18
         },
         {
@@ -1492,7 +1492,7 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 10,
+          "scoring_rank": 9,
           "defense_rank": 8
         },
         {
@@ -1551,18 +1551,18 @@
         },
         {
           "team": "TOR",
-          "gp": 21,
-          "ppg": 112.43,
-          "opp_ppg": 111.52,
-          "fg_pct": 46.5,
-          "three_pm": 11.62,
-          "three_pa": 33.81,
-          "three_pct": 34.4,
-          "opp_three_pm": 11.95,
-          "opp_three_pa": 32.86,
-          "opp_three_pct": 36.4,
-          "opp_fg_pct": 48.2,
-          "defensive_shooting_games": 21,
+          "gp": 22,
+          "ppg": 112.64,
+          "opp_ppg": 111.5,
+          "fg_pct": 46.7,
+          "three_pm": 11.41,
+          "three_pa": 33.32,
+          "three_pct": 34.2,
+          "opp_three_pm": 12.0,
+          "opp_three_pa": 32.82,
+          "opp_three_pct": 36.6,
+          "opp_fg_pct": 47.7,
+          "defensive_shooting_games": 22,
           "position_defense": {
             "PG": null,
             "SG": null,
@@ -1573,7 +1573,7 @@
           "paint_defense": null,
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
-          "scoring_rank": 15,
+          "scoring_rank": 16,
           "defense_rank": 13
         },
         {
@@ -1601,7 +1601,7 @@
           "rim_defense": null,
           "quality": "Calculated/Derived from BoxScore Lab NBA-derived game results",
           "scoring_rank": 26,
-          "defense_rank": 20
+          "defense_rank": 21
         },
         {
           "team": "WAS",
